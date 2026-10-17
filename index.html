@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare everyday tech products, browse buyer guides, and explore practical product reviews with SmartBuy Reviews.">
+  <meta name="theme-color" content="#102a43">
+  <title>SmartBuy Reviews — Find the right tech for you</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="SmartBuy Reviews home"><span class="brand-mark">S</span><span>SmartBuy<span class="brand-light"> Reviews</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#products">Reviews</a><a href="#guides">Buying guides</a><a href="#about">About</a>
+      </nav>
+      <button class="icon-button mobile-menu" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <button class="saved-button" id="savedToggle" aria-pressed="false"><span aria-hidden="true">♡</span> Saved <span class="saved-count" id="savedCount">0</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> BUY SMARTER, NOT HARDER</p>
+          <h1>Find the right tech.<br><span>Skip the guesswork.</span></h1>
+          <p class="hero-intro">Straightforward product reviews and practical buying guides to help you choose what fits your life and budget.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#products">Explore reviews <span aria-hidden="true">↗</span></a><a class="text-link" href="#guides">Read buying guides <span aria-hidden="true">→</span></a></div>
+          <div class="trust-row"><div class="avatar-stack"><span>✓</span><span>★</span><span>↗</span></div><p><strong>Clear comparisons.</strong> No-nonsense advice.</p></div>
+        </div>
+        <div class="hero-art" aria-label="Featured product cards illustration">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="floating-card card-headphones"><div class="product-emoji">🎧</div><div><strong>Wireless audio</strong><small>Find your sound</small></div><span class="mini-star">★ 4.8</span></div>
+          <div class="feature-device"><div class="device-screen"><div class="device-camera"></div><div class="device-shine"></div><span>SMART<br>CHOICE</span><small>BUYING GUIDE 01</small></div></div>
+          <div class="floating-card card-watch"><div class="watch-icon">⌚</div><div><strong>Everyday tech</strong><small>Made easier</small></div></div>
+          <div class="hero-note"><span class="note-icon">✦</span><span>Find your<br><strong>best fit</strong></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-strip">
+      <div class="container category-inner">
+        <p>SHOP BY CATEGORY</p>
+        <div class="category-buttons" id="categoryButtons">
+          <button class="category-chip active" data-category="All">✦ <span>All reviews</span></button>
+          <button class="category-chip" data-category="Audio">🎧 <span>Audio</span></button>
+          <button class="category-chip" data-category="Computers">💻 <span>Computers</span></button>
+          <button class="category-chip" data-category="Mobile">📱 <span>Mobile</span></button>
+          <button class="category-chip" data-category="Accessories">🔋 <span>Accessories</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE SHORTLIST</p><h2>Popular product reviews</h2><p class="section-subtitle">Explore our sample picks and compare the details that matter.</p></div>
+          <span class="result-count" id="resultCount">6 products</span>
+        </div>
+        <div class="toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Search products or keywords…" aria-label="Search products"></label>
+          <label class="sort-control"><span>Sort by</span><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="rating">Highest rated</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+        </div>
+        <div class="filter-line"><div class="active-filters" id="activeFilters"><span class="filter-label">Showing:</span><span class="filter-pill">All reviews</span></div><button class="clear-filters" id="clearFilters">Clear filters</button></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No matching products</h3><p>Try a different search term or clear your filters.</p><button class="button button-secondary" id="emptyReset">Reset filters</button></div>
+        <p class="demo-note">Demo project: products, ratings, prices and review text are illustrative sample data, not live offers or independently verified reviews.</p>
+      </div>
+    </section>
+
+    <section class="comparison-band">
+      <div class="container comparison-inner"><div class="comparison-icon">⚖</div><div><p class="eyebrow">DECISIONS, SIMPLIFIED</p><h2>Compare before you commit.</h2><p>Select up to three products to compare their prices, ratings and key features side by side.</p></div><button class="button button-light" id="compareButton" disabled>Compare selected <span id="compareCount">(0)</span></button></div>
+    </section>
+
+    <section class="section guides-section" id="guides">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">THE SMART BUYER</p><h2>Buying guides that make sense</h2><p class="section-subtitle">Start with what matters to you, then narrow down your options.</p></div></div>
+        <div class="guide-grid">
+          <article class="guide-card guide-blue"><div class="guide-visual">🎧</div><div class="guide-content"><span class="guide-tag">AUDIO · 5 MIN READ</span><h3>How to choose wireless headphones</h3><p>Understand comfort, battery life, noise cancellation and sound before you buy.</p><a href="#products" class="guide-link" data-guide-search="headphones">Explore audio picks <span>→</span></a></div></article>
+          <article class="guide-card guide-peach"><div class="guide-visual">💻</div><div class="guide-content"><span class="guide-tag">COMPUTERS · 6 MIN READ</span><h3>What to look for in a student laptop</h3><p>Balance performance, portability, battery life and price for everyday study.</p><a href="#products" class="guide-link" data-guide-search="laptop">Find a laptop <span>→</span></a></div></article>
+          <article class="guide-card guide-green"><div class="guide-visual">🔋</div><div class="guide-content"><span class="guide-tag">ACCESSORIES · 4 MIN READ</span><h3>Power banks: the essentials</h3><p>Learn about capacity, charging speed, ports and travel-friendly design.</p><a href="#products" class="guide-link" data-guide-search="power bank">Browse accessories <span>→</span></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="about">
+      <div class="container newsletter-inner"><div><p class="eyebrow">ABOUT SMARTBUY</p><h2>Good decisions start with good information.</h2><p>SmartBuy Reviews is a front-end demo for an online shopping and product-review website. Use it as a starter project and customise it for your own niche.</p></div><div class="newsletter-card"><div class="newsletter-symbol">✦</div><h3>Make this project yours</h3><p>Change product data, colors, categories and copy to match your project idea.</p><a class="button button-primary" href="README.md">Read setup guide <span>↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SmartBuy<span class="brand-light"> Reviews</span></span></a><p>Independent thinking for everyday buying decisions.</p><div class="footer-bottom"><span>© <span id="year"></span> SmartBuy Reviews · Demo project</span><span>Sample content only · No purchases are processed</span></div></div></footer>
+
+  <dialog id="productDialog" class="modal"><button class="modal-close" data-close="productDialog" aria-label="Close">×</button><div id="productDialogContent"></div></dialog>
+  <dialog id="compareDialog" class="modal compare-modal"><button class="modal-close" data-close="compareDialog" aria-label="Close">×</button><div id="compareDialogContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
