@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smart-buy-reviews-e5np.vercel.app/sitemap.xml
